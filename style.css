@@ -1,0 +1,48 @@
+h1, h3 {
+	color: red;
+}
+
+table {
+	border: 2px solid blue;
+}
+
+.text-center {
+	text-align: center;
+}
+
+#rounded-img{
+	border-radius: 90px;
+}
+h3{
+	color: turquoise;
+}
+
+body{
+	background-image: url(j.jpg);
+	background-repeat: no-repeat;
+	background-size: 100%;
+	
+}
+img{
+	opacity: 0.3;
+
+
+}
+
+img:hover{
+	opacity: 1.0;
+}
+
+background{
+	opacity: 0.3;
+}
+
+p{
+	color: purple;
+}
+
+td{
+	color: blue;
+}
+
+
